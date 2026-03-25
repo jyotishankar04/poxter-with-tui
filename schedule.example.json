@@ -1,0 +1,10 @@
+{
+  "id": "example-1",
+  "scheduledAt": "2026-03-26T10:00:00Z",
+  "topic": "AI agents",
+  "text": null,
+  "autoGenerate": true,
+  "researchFirst": true,
+  "tone": "professional",
+  "status": "pending"
+}

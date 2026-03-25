@@ -1,0 +1,42 @@
+{
+  "name": "poxter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted Twitter/X automation tool with AI-powered content generation",
+  "license": "MIT",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "dev": "pnpm -r --parallel run dev",
+    "clean": "pnpm -r run clean",
+    "lint": "pnpm -r run lint",
+    "tui": "pnpm --filter @poxter/tui start",
+    "api": "pnpm --filter @poxter/api start",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:studio": "prisma studio",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose run --rm poxter",
+    "docker:dev": "docker compose up"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "prisma": "^6.5.0",
+    "typescript": "^5.8.0"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.2",
+    "@types/react": "18.3.0",
+    "react": "18.3.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "18.3.1",
+      "react-dom": "18.3.1",
+      "react-reconciler": "0.29.2"
+    }
+  }
+}

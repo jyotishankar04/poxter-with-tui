@@ -1,0 +1,35 @@
+{
+  "name": "@poxter/tui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "poxter": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -b --watch",
+    "clean": "rm -rf dist",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@poxter/core": "workspace:*",
+    "@poxter/db": "workspace:*",
+    "@poxter/ai": "workspace:*",
+    "@poxter/twitter": "workspace:*",
+    "@poxter/research": "workspace:*",
+    "@poxter/scheduler": "workspace:*",
+    "@poxter/api": "workspace:*",
+    "ink": "^5.2.0",
+    "ink-text-input": "^6.0.0",
+    "ink-spinner": "^5.0.0",
+    "react": "^19.0.0",
+    "express": "^5.0.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,20 @@
+services:
+  poxter:
+    build: .
+    container_name: poxter
+    stdin_open: true
+    tty: true
+    env_file: .env
+    volumes:
+      - poxter_data:/app/data
+      - poxter_logs:/app/logs
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=file:/app/data/poxter.db
+
+volumes:
+  poxter_data:
+    driver: local
+  poxter_logs:
+    driver: local
